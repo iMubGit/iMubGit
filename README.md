@@ -1,9 +1,10 @@
 # Mubarak A. L.
 
-### Senior Backend & Applied AI Engineer
+### Senior Backend Engineer | Security & Compliance Tooling | Applied AI 
 
 Bilingual backend engineer (EN/FR) specializing in production-grade Python systems,
-Clean Architecture, and AI-powered workflows.
+Clean Architecture, AI-powered workflows and security & compliance automation.
+ 
 
 ---
 
@@ -21,6 +22,20 @@ Clean Architecture, and AI-powered workflows.
 
 ## Featured Projects
 
+## Security & Compliance Tooling
+
+### [FinAPI Sentinel](https://github.com/iMubGit/finapi-sentinel)
+Fast CLI tool that scans OpenAPI specs for security & compliance issues  
+- Detects missing authentication, unsafe endpoints, public sensitive routes  
+- Maps findings to PCI DSS, SOC 2, NDPA  
+- Built for real fintech security teams
+
+### [Postgres Audit Toolkit](https://github.com/iMubGit/pg-audit-toolkit)
+CLI tool that audits PostgreSQL databases for security risks  
+- SUPERUSER & privilege auditing  
+- PII column detection  
+- Compliance mapping (PCI DSS, SOC 2, NDPA)
+
 ### [EV Platform API](https://github.com/iMubGit/ev-platform)
 Production-grade EV Charging Infrastructure Backend
 - Clean Architecture · FastAPI · JWT Auth · Domain-Driven Design
@@ -33,7 +48,7 @@ Reduced reporting time from hours to minutes · 100% regulatory accuracy
 
 [Loom Demo →](https://www.loom.com/share/a8b9519386794691840066682bf66299)
 
-### AeroLog AI & Medi-Brief AI — Under NDA
+### AeroLog AI & Medi-Brief AI 
 - FAA-compliant flight operations platform (aviation)
 - HIPAA-compliant clinical privacy and redaction engine (healthcare)
 
