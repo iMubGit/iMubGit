@@ -1,6 +1,6 @@
 # Mubarak A. L.
 
-### Senior Backend Engineer | Security & Compliance Tooling | Applied AI 
+### Secure AI Solutions Engineer
 
 Bilingual backend engineer (EN/FR) specializing in production-grade Python systems,
 Clean Architecture, AI-powered workflows and security & compliance automation.
