@@ -1,59 +1,83 @@
-# Mubarak A. L.
+# M. L. Adebayo
 
-### Secure AI Solutions Engineer
+**Backend Developer | FastAPI | AI & MCP Integrations | Security-minded Backend Design**
 
-Bilingual backend engineer (EN/FR) specializing in production-grade Python systems,
-Clean Architecture, AI-powered workflows and security & compliance automation.
- 
+I build backend services, API integrations and AI-assisted workflows using FastAPI, PostgreSQL and modern AI integration tools.
 
----
+My approach emphasizes clean architecture, practical automation, reliable API design and security-minded backend development.
 
-## Tech Stack
+**Core technologies:** Python · FastAPI · PostgreSQL · SQLAlchemy · SQLite · MCP · Anthropic API · pytest · GitHub Actions · Docker Compose
 
-**Backend:** Python · FastAPI · Django · SQLAlchemy · Pydantic v2 · PostgreSQL · Redis
+## Selected projects
 
-**AI Engineering:** RAG Pipelines · LLM Integration ·Anthropic API · Gemini · OpenAI · Whisper
+### [Fintech Ops Agent](https://github.com/iMubGit/fintech-ops-agent)
 
-**Infrastructure:** Docker · AWS · GitHub Actions · JWT · OAuth2 · HIPAA/SOC2
+An AI-assisted operations workflow over synthetic West African mobile-money data.
 
-**Languages:** English (Fluent) · French (Fluent)
+- FastAPI backend for merchant, KYC, transaction, and audit-history queries.
+- MCP server exposing five read-oriented tools to an AI agent.
+- Claude API tool-use loop through an interactive Python CLI.
+- Repeatable synthetic data generation, SQLite-backed CI, and Docker Compose setup.
 
----
-
-## Featured Projects
-
-## Security & Compliance Tooling
-
-### [FinAPI Sentinel](https://github.com/iMubGit/finapi-sentinel)
-Fast CLI tool that scans OpenAPI specs for security & compliance issues  
-- Detects missing authentication, unsafe endpoints, public sensitive routes  
-- Maps findings to PCI DSS, SOC 2, NDPA  
-- Built for real fintech security teams
-
-### [Postgres Audit Toolkit](https://github.com/iMubGit/pg-audit-toolkit)
-CLI tool that audits PostgreSQL databases for security risks  
-- SUPERUSER & privilege auditing  
-- PII column detection  
-- Compliance mapping (PCI DSS, SOC 2, NDPA)
+*Local portfolio demo, not production software. No API authentication yet.*
 
 ### [EV Platform API](https://github.com/iMubGit/ev-platform)
-Production-grade EV Charging Infrastructure Backend
-- Clean Architecture · FastAPI · JWT Auth · Domain-Driven Design
-- Repository pattern with in-memory/PostgreSQL swap capability
-- 22 unit tests · GitHub Actions CI
 
-### AI-Driven FAA Regulatory Compliance Engine
-Automated FAA 8010-4 Reporting — Whisper-powered voice-to-FAA form pipeline
-Reduced reporting time from hours to minutes · 100% regulatory accuracy
+A FastAPI backend prototype for EV chargers, charging sessions, and telemetry.
 
-[Loom Demo →](https://www.loom.com/share/a8b9519386794691840066682bf66299)
+- Clean Architecture: domain entities, use cases, and repository interfaces.
+- JWT-authenticated charging-session operations with ownership checks.
+- Unit tests and a GitHub Actions workflow.
 
-### AeroLog AI & Medi-Brief AI 
-- FAA-compliant flight operations platform (aviation)
-- HIPAA-compliant clinical privacy and redaction engine (healthcare)
+*Prototype with in-memory storage. Charger-management and telemetry route authentication has not yet been merged into `main`.*
 
-Full details: [LinkedIn Projects](https://www.linkedin.com/in/mubarakadebayo/details/projects/)
+### [Postgres Audit Toolkit](https://github.com/iMubGit/pg-audit-toolkit)
+
+A Python command-line utility that screens PostgreSQL role privileges and flags column names that may indicate sensitive data.
+
+- Checks selected privileges, including SUPERUSER, CREATEROLE, and CREATEDB.
+- Human-readable and JSON output.
+- Mock-based tests and a GitHub Actions workflow.
+
+*Early screening tool, not a full audit. Tests use mocked database responses.*
+
+### [FinAPI Sentinel](https://github.com/iMubGit/finapi-sentinel)
+
+A command-line tool that checks OpenAPI specifications for selected security patterns.
+
+- Parses OpenAPI YAML and JSON.
+- Flags missing authentication declarations, unauthenticated destructive operations, and HTTP server URLs.
+- Checks POST, PUT, and PATCH operations for declared rate-limit response headers.
+- Parser and selected rule tests.
+
+*Static specification checks only. The rate-limit rule does not yet have tests.*
+
+## Additional projects
+
+- [WAEMU Aggregator](https://github.com/iMubGit/waemu-aggregator): an exploratory mobile-money project with domain entities, value objects, and a state machine (in progress).
+- [Weather API Project](https://github.com/iMubGit/weather-api-project): an external weather API integration with response formatting.
+
+More project notes and mentoring work are on my [LinkedIn projects](https://www.linkedin.com/in/mubarakadebayo/details/projects/).
+
+## Teaching
+
+- **Faculty Member, Aptech Osun** | 2026–Present
+- **Python Tutor/Instructor, Obafemi Awolowo University** | 2021–April 2025
+
+## Education
+
+- B.Sc. Mathematics, Obafemi Awolowo University
+- Baccalauréat Scientifique, Côte d'Ivoire
+
+## Languages
+
+English (fluent) · French (DELF B2, Institut Français Abuja)
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/mubarakadebayo)
+- Email: [lefilsadebayo@gmail.com](mailto:lefilsadebayo@gmail.com)
 
 ---
 
-*Available for remote roles and relocation opportunities · lefilsadebayo@gmail.com*
+*Open to remote Backend, API integration, automation, and scoped AI/MCP integration*
