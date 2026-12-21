@@ -29,7 +29,7 @@ A FastAPI backend prototype for EV chargers, charging sessions, and telemetry.
 - JWT-authenticated charging-session operations with ownership checks.
 - Unit tests and a GitHub Actions workflow.
 
-*Prototype with in-memory storage. Charger-management and telemetry route authentication has not yet been merged into `main`.*
+*Prototype with in-memory storage. Charger-management and telemetry routes require JWT authentication. Telemetry still uses the administrator token, not per-device credentials.*
 
 ### [Postgres Audit Toolkit](https://github.com/iMubGit/pg-audit-toolkit)
 
